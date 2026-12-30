@@ -1,10 +1,10 @@
 {
   "name": "logo-maker-c10",
   "version": "1.0.0",
-  "description": "Run the following command and answer the prompts to generate your logo:",
+  "description": "Command-line tool that makes simple SVG logos",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest"
   },
   "keywords": [],
   "author": "",
