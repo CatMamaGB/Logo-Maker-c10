@@ -18,8 +18,9 @@ A Node.js command-line application that generates custom SVG logos. This tool al
 3. Install dependencies by running: `npm install`
 
 ## Usage
-Run the following command and answer the prompts to generate your logo: `node index.js`
+To generate your logo:
 
+1. Run `node index.js`
 2. Follow the prompts to create your logo:
    - Enter up to three characters for your logo text
    - Choose a text color (keyword or hexadecimal value)
@@ -33,7 +34,7 @@ Here are some example logos created with this application:
 - Triangle with text "ABC"
 - Square with text "XYZ"
 
-(Note: Add screenshots or links to example SVGs here)
+See [`examples/logo.svg`](examples/logo.svg) for a sample.
 
 ## Tests
 Run the test suite using: `npm test`
